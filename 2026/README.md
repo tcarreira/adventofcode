@@ -1,6 +1,6 @@
 # Solutions to [https://adventofcode.com/2026](https://adventofcode.com/2026)
 
-- Day 01
+- [Day 01](day-01)
 - Day 02
 - Day 03
 - Day 04
