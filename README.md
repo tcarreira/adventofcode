@@ -11,9 +11,9 @@
 
 ```
 git submodule update --init --remote  # fetch and init submodules
-python3 -m virtualenv .venv
+uv venv
 . .venv/bin/activate
-pip install -r requirements.txt -r aoc-to-markdown/requirements.txt
+uv pip install -r requirements.txt
 echo "SESSION_ID=<session cookie>" > .env
 ```
 
@@ -31,4 +31,3 @@ and refresh the `README.md`, after completing part 1, with:
 
 You may use other arguments. For more information type `./start_aoc_day.py -h`
 or visit [aoc-to-markdown repository](https://github.com/antonio-ramadas/aoc-to-markdown).
-
